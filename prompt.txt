@@ -1,0 +1,27 @@
+
+
+Create a simple login page using only HTML and CSS (no JavaScript).
+
+
+
+Prompt 1 :
+
+-A centered login form card
+-Title: “Login”
+-Input field for Email or Username
+-Input field for Password
+-A Login button
+-A “Forgot Password?” link under the button
+
+prompt 2 :
+
+-Center the form vertically and horizontally
+-Use a clean and modern design
+-Use soft background color (light gray or light blue)
+-Rounded input fields and button
+-Add a subtle shadow to the login card
+-Make it responsive for mobile and desktop
+-Use good spacing and simple styling
+-Use vannilla css and let the IDE be vscode
+-Use HTML and CSS only.
+

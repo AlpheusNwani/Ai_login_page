@@ -1,0 +1,26 @@
+
+
+jiri HTML na CSS ruo peji mbanye di mma.
+
+Pejia ga enwe ihe ndia:
+
+kaadi fom di na etiti
+Aha: “mbanye”
+Ogige ntinye maka Email ma ọ bụ Aha njirimara
+Ogige ntinye maka Okwuntughe
+mbanye
+Njikọ “Chefuo okwuntughe?”
+
+prompt 2 :
+
+-Center the form vertically and horizontally
+-Use a clean and modern design
+-Use soft background color (light gray or light blue)
+-Rounded input fields and button
+-Add a subtle shadow to the login card
+-Make it responsive for mobile and desktop
+-Use good spacing and simple styling
+-Use vannilla css and let the IDE be vscode
+-Use HTML and CSS only.
+
+
