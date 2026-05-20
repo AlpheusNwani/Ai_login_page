@@ -1,8 +1,0 @@
-
-Peji mbanye a emechara! Ọ na-agụnye:
-
-Kaadi dị mma na etiti ihuenyo na agba gradient (ọcha na purple/blue)
-Aha "Mbanye" na akara ahụhụ
-Ogige ntinye maka Email/Aha njirimara na Okwuntughe na borders na-acha anụnụ anụnụ na hover effects
-Bọtịnụ "Mbanye" na-acha mma na gradient na hover animation
-Njikọ "Chefuo okwuntughe?" na-acha anụnụ anụnụ

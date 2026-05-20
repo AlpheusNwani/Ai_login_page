@@ -1,27 +1,8 @@
 
+Peji mbanye a emechara! Ọ na-agụnye:
 
-Create a simple login page using only HTML and CSS (no JavaScript).
-
-
-
-Prompt 1 :
-
--A centered login form card
--Title: “Login”
--Input field for Email or Username
--Input field for Password
--A Login button
--A “Forgot Password?” link under the button
-
-prompt 2 :
-
--Center the form vertically and horizontally
--Use a clean and modern design
--Use soft background color (light gray or light blue)
--Rounded input fields and button
--Add a subtle shadow to the login card
--Make it responsive for mobile and desktop
--Use good spacing and simple styling
--Use vannilla css and let the IDE be vscode
--Use HTML and CSS only.
-
+Kaadi dị mma na etiti ihuenyo na agba gradient (ọcha na purple/blue)
+Aha "Mbanye" na akara ahụhụ
+Ogige ntinye maka Email/Aha njirimara na Okwuntughe na borders na-acha anụnụ anụnụ na hover effects
+Bọtịnụ "Mbanye" na-acha mma na gradient na hover animation
+Njikọ "Chefuo okwuntughe?" na-acha anụnụ anụnụ

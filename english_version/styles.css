@@ -1,0 +1,131 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* =========================
+   MOBILE FIRST (DEFAULT)
+========================= */
+
+body {
+  background: linear-gradient(135deg, #e3f2fd, #fce4ec);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* LOGIN CONTAINER (MOBILE) */
+
+.login-container {
+  background: #fff;
+  width: 100%;
+  max-width: 350px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+/* TITLE */
+
+.login-container h2 {
+  margin-bottom: 15px;
+  font-size: 22px;
+  color: #333;
+}
+
+/* INPUTS */
+
+.login-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+.login-container input:focus {
+  border-color: #1976d2;
+}
+
+/* BUTTON */
+
+.login-container button {
+  width: 100%;
+  padding: 12px;
+  background: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.login-container button:hover {
+  background: #0d47a1;
+}
+
+/* LINK */
+
+.login-container a {
+  display: block;
+  margin-top: 12px;
+  font-size: 13px;
+  color: #1976d2;
+  text-decoration: none;
+}
+
+.login-container a:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   TABLET (768px and above)
+========================= */
+
+@media (min-width: 768px) {
+
+  .login-container {
+    max-width: 400px;
+    padding: 25px;
+  }
+
+  .login-container h2 {
+    font-size: 26px;
+  }
+
+  .login-container input {
+    font-size: 15px;
+  }
+
+  .login-container button {
+    font-size: 16px;
+  }
+}
+
+/* =========================
+   DESKTOP (1024px and above)
+========================= */
+
+@media (min-width: 1024px) {
+
+  .login-container {
+    max-width: 420px;
+  }
+
+  body {
+    background: linear-gradient(135deg, #bbdefb, #f8bbd0);
+  }
+}

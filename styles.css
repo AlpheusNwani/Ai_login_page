@@ -1,131 +1,460 @@
-/* =========================
-   GLOBAL RESET
-========================= */
+/* ========================================
+   LOGIN PAGE STYLES
+   Pure CSS - No JavaScript
+   ======================================== */
 
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-
-/* =========================
-   MOBILE FIRST (DEFAULT)
-========================= */
 
 body {
-  background: linear-gradient(135deg, #e3f2fd, #fce4ec);
-  min-height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
 }
 
-/* LOGIN CONTAINER (MOBILE) */
+/* ========================================
+   LOGIN CARD
+   ======================================== */
 
-.login-container {
-  background: #fff;
-  width: 100%;
-  max-width: 350px;
-  padding: 20px;
-  border-radius: 15px;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
-  text-align: center;
+.login-card {
+    background: white;
+    border-radius: 24px;
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.3);
+    padding: 50px 45px;
+    width: 100%;
+    max-width: 460px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
 }
 
-/* TITLE */
-
-.login-container h2 {
-  margin-bottom: 15px;
-  font-size: 22px;
-  color: #333;
+.login-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: linear-gradient(90deg, #667eea, #764ba2, #f093fb, #f5576c);
 }
 
-/* INPUTS */
+/* ========================================
+   ICON
+   ======================================== */
 
-.login-container input {
-  width: 100%;
-  padding: 12px;
-  margin: 8px 0;
-  border: 1px solid #ccc;
-  border-radius: 8px;
-  font-size: 14px;
-  outline: none;
+.icon-wrapper {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px;
+    box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+    animation: float 3s ease-in-out infinite;
 }
 
-.login-container input:focus {
-  border-color: #1976d2;
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
 }
 
-/* BUTTON */
-
-.login-container button {
-  width: 100%;
-  padding: 12px;
-  background: #1976d2;
-  color: white;
-  border: none;
-  border-radius: 8px;
-  font-size: 15px;
-  cursor: pointer;
-  margin-top: 10px;
-  transition: 0.3s;
+.icon-wrapper svg {
+    width: 36px;
+    height: 36px;
+    fill: white;
 }
 
-.login-container button:hover {
-  background: #0d47a1;
+/* ========================================
+   HEADINGS
+   ======================================== */
+
+.login-card h1 {
+    color: #2d3748;
+    font-size: 34px;
+    margin-bottom: 8px;
+    font-weight: 800;
 }
 
-/* LINK */
-
-.login-container a {
-  display: block;
-  margin-top: 12px;
-  font-size: 13px;
-  color: #1976d2;
-  text-decoration: none;
-}
-
-.login-container a:hover {
-  text-decoration: underline;
-}
-
-/* =========================
-   TABLET (768px and above)
-========================= */
-
-@media (min-width: 768px) {
-
-  .login-container {
-    max-width: 400px;
-    padding: 25px;
-  }
-
-  .login-container h2 {
-    font-size: 26px;
-  }
-
-  .login-container input {
+.subtitle {
+    color: #718096;
     font-size: 15px;
-  }
-
-  .login-container button {
-    font-size: 16px;
-  }
+    margin-bottom: 35px;
 }
 
-/* =========================
-   DESKTOP (1024px and above)
-========================= */
+/* ========================================
+   FORM GROUPS
+   ======================================== */
 
-@media (min-width: 1024px) {
+.form-group {
+    margin-bottom: 22px;
+    text-align: left;
+}
 
-  .login-container {
-    max-width: 420px;
-  }
+.form-group label {
+    display: block;
+    color: #4a5568;
+    font-size: 14px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
 
-  body {
-    background: linear-gradient(135deg, #bbdefb, #f8bbd0);
-  }
+/* ========================================
+   INPUT WRAPPER
+   ======================================== */
+
+.input-wrapper {
+    position: relative;
+}
+
+.input-wrapper input {
+    width: 100%;
+    padding: 14px 45px 14px 16px;
+    border: 2px solid #e2e8f0;
+    border-radius: 14px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    outline: none;
+    background: #f7fafc;
+}
+
+.input-wrapper input:focus {
+    border-color: #667eea;
+    background: white;
+    box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.15);
+}
+
+.input-wrapper input::placeholder {
+    color: #a0aec0;
+}
+
+/* ========================================
+   PASSWORD TOGGLE (Checkbox Hack)
+   ======================================== */
+
+.password-toggle {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 18px;
+    user-select: none;
+}
+
+.password-toggle input {
+    display: none;
+}
+
+.password-toggle .show-icon,
+.password-toggle .hide-icon {
+    color: #a0aec0;
+    transition: color 0.2s;
+}
+
+.password-toggle:hover .show-icon,
+.password-toggle:hover .hide-icon {
+    color: #667eea;
+}
+
+.password-toggle .hide-icon {
+    display: none;
+}
+
+.password-toggle input:checked ~ .show-icon {
+    display: none;
+}
+
+.password-toggle input:checked ~ .hide-icon {
+    display: inline;
+}
+
+/* ========================================
+   PASSWORD STRENGTH (CSS Only)
+   ======================================== */
+
+.password-strength {
+    margin-top: 8px;
+    height: 4px;
+    border-radius: 2px;
+    background: #e2e8f0;
+    overflow: hidden;
+}
+
+.strength-bar {
+    height: 100%;
+    width: 0%;
+    transition: all 0.4s ease;
+    border-radius: 2px;
+}
+
+#password:placeholder-shown ~ .password-strength .strength-bar {
+    width: 0%;
+}
+
+#password:valid ~ .password-strength .strength-bar {
+    width: 100%;
+    background: #38a169;
+}
+
+#password:invalid:not(:placeholder-shown) ~ .password-strength .strength-bar {
+    width: 50%;
+    background: #dd6b20;
+}
+
+.strength-labels {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+    font-size: 12px;
+    color: #a0aec0;
+}
+
+/* ========================================
+   OPTIONS ROW
+   ======================================== */
+
+.options-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.remember-me {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #4a5568;
+    cursor: pointer;
+}
+
+.remember-me input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #667eea;
+    cursor: pointer;
+}
+
+.forgot-link {
+    color: #667eea;
+    text-decoration: none;
+    font-weight: 800;
+    transition: color 0.2s ease;
+}
+
+.forgot-link:hover {
+    color: #764ba2;
+    text-decoration: underline;
+}
+
+/* ========================================
+   LOGIN BUTTON
+   ======================================== */
+
+.btn-login {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 14px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 25px;
+}
+
+.btn-login:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(102, 126, 234, 0.5);
+}
+
+.btn-login:active {
+    transform: translateY(-1px);
+}
+
+/* ========================================
+   DIVIDER
+   ======================================== */
+
+.divider {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+    color: #a0aec0;
+    font-size: 13px;
+}
+
+.divider::before,
+.divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: #e2e8f0;
+}
+
+.divider span {
+    padding: 0 15px;
+}
+
+/* ========================================
+   SOCIAL LOGIN
+   ======================================== */
+
+.social-login {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.social-btn {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    background: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #4a5568;
+    text-decoration: none;
+}
+
+.social-btn:hover {
+    border-color: #667eea;
+    background: #f7fafc;
+    transform: translateY(-2px);
+}
+
+.social-btn svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* ========================================
+   SIGNUP TEXT
+   ======================================== */
+
+.signup-text {
+    color: #718096;
+    font-size: 14px;
+}
+
+.signup-text a {
+    color: #667eea;
+    text-decoration: none;
+    font-weight: 800;
+}
+
+.signup-text a:hover {
+    text-decoration: underline;
+}
+
+/* ========================================
+   DARK MODE TOGGLE (Checkbox Hack)
+   ======================================== */
+
+.dark-toggle {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.dark-toggle input {
+    display: none;
+}
+
+.dark-toggle-label {
+    cursor: pointer;
+    font-size: 20px;
+    color: #a0aec0;
+    transition: color 0.3s;
+    user-select: none;
+}
+
+.dark-toggle-label:hover {
+    color: #667eea;
+}
+
+.dark-toggle .moon { display: inline; }
+.dark-toggle .sun { display: none; }
+
+.dark-toggle input:checked ~ .dark-toggle-label .moon { display: none; }
+.dark-toggle input:checked ~ .dark-toggle-label .sun { display: inline; }
+
+/* ========================================
+   DARK MODE STYLES
+   ======================================== */
+
+body:has(.dark-toggle input:checked) {
+    background: linear-gradient(135deg, #1a202c 0%, #2d3748 100%);
+}
+
+body:has(.dark-toggle input:checked) .login-card {
+    background: #2d3748;
+}
+
+body:has(.dark-toggle input:checked) .login-card h1 {
+    color: #e2e8f0;
+}
+
+body:has(.dark-toggle input:checked) .subtitle {
+    color: #a0aec0;
+}
+
+body:has(.dark-toggle input:checked) .form-group label {
+    color: #e2e8f0;
+}
+
+body:has(.dark-toggle input:checked) .input-wrapper input {
+    background: #4a5568;
+    border-color: #4a5568;
+    color: #e2e8f0;
+}
+
+body:has(.dark-toggle input:checked) .input-wrapper input::placeholder {
+    color: #a0aec0;
+}
+
+body:has(.dark-toggle input:checked) .remember-me {
+    color: #e2e8f0;
+}
+
+body:has(.dark-toggle input:checked) .social-btn {
+    background: #4a5568;
+    border-color: #4a5568;
+    color: #e2e8f0;
+}
+
+body:has(.dark-toggle input:checked) .social-btn:hover {
+    background: #718096;
+}
+
+body:has(.dark-toggle input:checked) .signup-text {
+    color: #a0aec0;
+}
+
+body:has(.dark-toggle input:checked) .divider::before,
+body:has(.dark-toggle input:checked) .divider::after {
+    background: #4a5568;
+}
+
+body:has(.dark-toggle input:checked) .divider span {
+    color: #a0aec0;
 }
